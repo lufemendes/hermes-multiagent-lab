@@ -1,0 +1,11 @@
+delegation:
+  backend: profile_routes
+  max_spawn_depth: 1
+  max_iterations: 30
+  backends:
+    profile_routes:
+      profiles:
+        - name: lab-pedagogico
+          description: "Planejamento educacional e avaliação de atividades em EPT."
+        - name: lab-acessibilidade
+          description: "Revisão de barreiras e acessibilidade educacional."

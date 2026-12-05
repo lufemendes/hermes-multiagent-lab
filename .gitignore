@@ -1,0 +1,10 @@
+.env
+.env.*
+auth.json
+**/memories/
+**/sessions/
+**/logs/
+**/state.db*
+**/credential_pool.json
+outputs/
+local/
